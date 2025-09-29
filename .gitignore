@@ -1,0 +1,15 @@
+# Ignora la cartella dei file di input
+Alimentazione/
+documenti CE/
+Filename neonatologia/
+minute/
+Neurosviluppo/
+Data_Dictonary/
+*README.txt
+
+raw/
+*Database RM-sam.xlsx
+*DB VLBW 15-24.xlsx 
+*VLBW griff dal 2012.xlsx
+output/
+
